@@ -27,7 +27,7 @@ const groups = [
 
 export function Skills() {
   return (
-    <section id="skills" aria-labelledby="skills-heading" className="py-20 sm:py-28">
+    <section id="skills" aria-labelledby="skills-heading" className="py-8 md:py-12">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <Reveal>
           <SectionHeading id="skills-heading" eyebrow="Skills" title="What I work with" />

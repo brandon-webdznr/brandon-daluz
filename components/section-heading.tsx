@@ -7,7 +7,7 @@ type SectionHeadingProps = {
 export function SectionHeading({ id, eyebrow, title }: SectionHeadingProps) {
   return (
     <div>
-      <p className="text-sm font-medium uppercase tracking-widest text-primary">
+      <p className="text-sm font-medium uppercase tracking-widest text-primary-text">
         {eyebrow}
       </p>
       <h2

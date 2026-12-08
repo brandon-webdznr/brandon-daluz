@@ -10,7 +10,7 @@ const facts = [
 
 export function About() {
   return (
-    <section id="about" aria-labelledby="about-heading" className="py-20 sm:py-28">
+    <section id="about" aria-labelledby="about-heading" className="py-8 md:py-12">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <Reveal>
           <SectionHeading id="about-heading" eyebrow="About" title="A little more about me" />

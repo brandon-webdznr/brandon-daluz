@@ -35,7 +35,7 @@ export function SiteHeader() {
               <li key={link.href}>
                 <a
                   href={link.href}
-                  className="text-muted-foreground transition-colors hover:text-primary"
+                  className="text-muted-foreground transition-colors hover:text-primary-text"
                 >
                   {link.label}
                 </a>
@@ -46,7 +46,7 @@ export function SiteHeader() {
 
         <button
           type="button"
-          className="flex size-10 items-center justify-center rounded-lg border border-border text-foreground transition-colors hover:border-primary hover:text-primary sm:hidden"
+          className="flex size-10 items-center justify-center rounded-lg border border-border text-foreground transition-colors hover:border-primary hover:text-primary-text sm:hidden"
           aria-expanded={open}
           aria-controls="mobile-menu"
           aria-label={open ? 'Close menu' : 'Open menu'}
@@ -68,7 +68,7 @@ export function SiteHeader() {
                 <a
                   href={link.href}
                   onClick={() => setOpen(false)}
-                  className="block py-3 text-base text-muted-foreground transition-colors hover:text-primary"
+                  className="block py-3 text-base text-muted-foreground transition-colors hover:text-primary-text"
                 >
                   {link.label}
                 </a>
