@@ -6,11 +6,11 @@ export function Hero() {
     <section
       id="top"
       aria-labelledby="hero-heading"
-      className="flex min-h-[calc(85svh-4rem)] items-center"
+      className="flex min-h-[calc(80svh-4rem)] items-center"
     >
-      <div className="mx-auto w-full max-w-6xl px-5 py-20 sm:px-8">
+      <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 md:py-24">
         <Reveal>
-          <p className="text-sm font-medium uppercase tracking-widest text-primary">
+          <p className="text-sm font-medium uppercase tracking-widest text-primary-text">
             Web Developer in Seminole, FL
           </p>
         </Reveal>
@@ -40,7 +40,7 @@ export function Hero() {
               href="https://webdznr.io"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-primary/60 px-6 font-semibold text-foreground transition-all hover:-translate-y-0.5 hover:border-primary hover:text-primary motion-reduce:hover:translate-y-0"
+              className="inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-primary/60 px-6 font-semibold text-foreground transition-all hover:-translate-y-0.5 hover:border-primary hover:text-primary-text motion-reduce:hover:translate-y-0"
             >
               Visit Web.dznr
               <ArrowUpRight className="size-4" aria-hidden="true" />

@@ -21,7 +21,7 @@ const channels = [
 
 export function Contact() {
   return (
-    <section id="contact" aria-labelledby="contact-heading" className="py-20 sm:py-28">
+    <section id="contact" aria-labelledby="contact-heading" className="py-8 pb-16 md:py-12 md:pb-24">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <Reveal>
           <SectionHeading id="contact-heading" eyebrow="Contact" title="Let's talk" />
@@ -43,7 +43,7 @@ export function Contact() {
                   </span>
                   <span className="flex min-w-0 flex-1 flex-col">
                     <span className="text-sm text-muted-foreground">{label}</span>
-                    <span className="truncate text-xl font-semibold transition-colors group-hover:text-primary sm:text-2xl">
+                    <span className="truncate text-xl font-semibold transition-colors group-hover:text-primary-text sm:text-2xl">
                       {value}
                     </span>
                   </span>

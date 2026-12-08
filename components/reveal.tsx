@@ -16,14 +16,23 @@ export function Reveal({ children, className, delay = 0 }: RevealProps) {
   useEffect(() => {
     const node = ref.current
     if (!node) return
+
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    if (prefersReducedMotion || typeof IntersectionObserver === 'undefined') {
+      setVisible(true)
+      return
+    }
+
+    // Reveal anything already on screen or scrolled past (e.g. after an anchor jump),
+    // so content is never stuck invisible.
     const observer = new IntersectionObserver(
       ([entry]) => {
-        if (entry.isIntersecting) {
+        if (entry.isIntersecting || entry.boundingClientRect.top < window.innerHeight) {
           setVisible(true)
           observer.disconnect()
         }
       },
-      { threshold: 0.15, rootMargin: '0px 0px -40px 0px' },
+      { threshold: 0 },
     )
     observer.observe(node)
     return () => observer.disconnect()
@@ -32,7 +41,7 @@ export function Reveal({ children, className, delay = 0 }: RevealProps) {
   return (
     <div
       ref={ref}
-      style={{ transitionDelay: `${delay}ms` }}
+      style={{ transitionDelay: visible ? `${delay}ms` : undefined }}
       className={cn(
         'transition-all duration-700 ease-out motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none',
         visible ? 'translate-y-0 opacity-100' : 'translate-y-4 opacity-0',

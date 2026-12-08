@@ -18,6 +18,7 @@
   --color-secondary: var(--secondary);
   --color-primary-foreground: var(--primary-foreground);
   --color-primary: var(--primary);
+  --color-primary-text: var(--primary-text);
   --color-popover-foreground: var(--popover-foreground);
   --color-popover: var(--popover);
   --color-card-foreground: var(--card-foreground);
@@ -39,14 +40,15 @@
   --card-foreground: #e8edf2;
   --popover: #121821;
   --popover-foreground: #e8edf2;
-  --primary: #3b82f6;
-  --primary-foreground: #0b0f14;
+  --primary: #2563eb;
+  --primary-foreground: #ffffff;
+  --primary-text: #3b82f6;
   --secondary: #121821;
   --secondary-foreground: #e8edf2;
   --muted: #121821;
   --muted-foreground: #9aa6b4;
-  --accent: #3b82f6;
-  --accent-foreground: #0b0f14;
+  --accent: #2563eb;
+  --accent-foreground: #ffffff;
   --border: rgb(232 237 242 / 0.09);
   --input: rgb(232 237 242 / 0.12);
   --ring: #3b82f6;
